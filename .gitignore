@@ -1,0 +1,12 @@
+/build/
+/runtime/
+/Recordings/
+*.zip
+launch.log
+*.mkv
+*.mp4
+*.log
+*.bgra
+*.dll
+*.exe
+__pycache__/
